@@ -4,7 +4,7 @@ NYC Yellow Taxi Analytics Dashboard built using Python, DuckDB, Pandas, Plotly a
 
 Features:
 
-1 Trip demand analysis
-2 Revenue analysis
-3 Borough-wise analysis
-4 Pickup zone analysis
+Trip demand analysis
+Revenue analysis
+Borough-wise analysis
+Pickup zone analysis
