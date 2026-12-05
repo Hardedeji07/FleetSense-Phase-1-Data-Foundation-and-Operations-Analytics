@@ -1,4 +1,4 @@
-FleetSense
+@FleetSense
 NYC Yellow Taxi Analytics Dashboard built using Python, DuckDB, Pandas, Plotly and Streamlit.
 
 Features:
