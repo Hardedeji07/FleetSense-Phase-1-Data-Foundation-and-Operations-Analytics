@@ -1,0 +1,21 @@
+# Python & Environments
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.coverage
+
+# Environment & Secrets
+.env
+*.pem
+*.key
+
+# Raw & Processed Data / Warehouse Binaries (Never commit per NFR/Section 8)
+data/raw/
+data/processed/
+data/quarantine/
+data/warehouse/
+*.parquet
+*.duckdb
+*.duckdb.wal
